@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Extrator de Palavras Moderno</title>
+<style>
+  /* Fundo visionário com gradiente animado */
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #0ff;
+  }
+
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  /* Container com luzes piscando */
+  .extrator {
+    position: relative;
+    background: rgba(0, 255, 255, 0.1);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #0ff, inset 0 0 30px #0ff;
+    backdrop-filter: blur(10px);
+    width: 360px;
+    text-align: center;
+  }
+
+  /* Luzes piscando nas bordas */
+  .extrator::before, .extrator::after {
